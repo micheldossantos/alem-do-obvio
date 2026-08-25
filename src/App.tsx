@@ -1,6 +1,7 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom'
 import Home from './pages/Home'
 import Autism from './pages/Autism'
+import ADHD from './pages/ADHD'
 
 function App() {
   return (
@@ -12,6 +13,11 @@ function App() {
         <Route
           path="/recursos/autismo"
           element={<Autism />}
+        />
+
+        <Route
+          path="/recursos/tdah"
+          element={<ADHD />}
         />
 
       </Routes>

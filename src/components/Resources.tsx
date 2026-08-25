@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom'
 function Resources() {
   return (
     <section
@@ -26,27 +27,27 @@ function Resources() {
         <div className="mt-16 grid gap-6 md:grid-cols-2">
 
           {/* Autismo */}
-          <a
-            href="#"
-            className="group rounded-3xl border border-slate-200 bg-slate-50 p-8 transition duration-200 hover:-translate-y-1 hover:border-blue-200 hover:bg-blue-50 hover:shadow-lg hover:shadow-blue-950/5"
-          >
-            <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-2xl">
-              🧩
-            </div>
+<Link
+  to="/recursos/autismo"
+  className="group rounded-3xl border border-slate-200 bg-slate-50 p-8 transition duration-200 hover:-translate-y-1 hover:border-blue-200 hover:bg-blue-50 hover:shadow-lg hover:shadow-blue-950/5"
+>
+  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-2xl">
+    🧩
+  </div>
 
-            <h3 className="mt-6 text-2xl font-bold text-blue-950">
-              Autismo
-            </h3>
+  <h3 className="mt-6 text-2xl font-bold text-blue-950">
+    Autismo
+  </h3>
 
-            <p className="mt-3 max-w-lg leading-7 text-slate-600">
-              Entenda conceitos, características e diferentes formas
-              de manifestação do transtorno do espectro autista.
-            </p>
+  <p className="mt-3 max-w-lg leading-7 text-slate-600">
+    Entenda conceitos, características e diferentes formas
+    de manifestação do transtorno do espectro autista.
+  </p>
 
-            <span className="mt-6 inline-flex font-semibold text-blue-600 transition group-hover:translate-x-1">
-              Conhecer →
-            </span>
-          </a>
+  <span className="mt-6 inline-flex font-semibold text-blue-600 transition group-hover:translate-x-1">
+    Conhecer →
+  </span>
+</Link>
 
           {/* TDAH */}
           <a

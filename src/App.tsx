@@ -3,6 +3,7 @@ import Home from './pages/Home'
 import Autism from './pages/Autism'
 import ADHD from './pages/ADHD'
 import Glossary from './pages/Glossary'
+import FAQ from './pages/FAQ'
 
 function App() {
   return (
@@ -24,6 +25,11 @@ function App() {
         path="/recursos/glossario"
         element={<Glossary />}
         />
+        <Route
+       path="/recursos/faq"
+      element={<FAQ />}
+        />
+        
       </Routes>
     </BrowserRouter>
   )

@@ -74,8 +74,8 @@ function Resources() {
           </Link>
 
           {/* Glossário */}
-          <a
-            href="#"
+          <Link
+            to="/recursos/glossario"
             className="group rounded-3xl border border-slate-200 bg-slate-50 p-8 transition duration-200 hover:-translate-y-1 hover:border-blue-200 hover:bg-blue-50 hover:shadow-lg hover:shadow-blue-950/5"
           >
             <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-blue-100 text-2xl">
@@ -94,7 +94,7 @@ function Resources() {
             <span className="mt-6 inline-flex font-semibold text-blue-600 transition group-hover:translate-x-1">
               Explorar →
             </span>
-          </a>
+          </Link>
 
           {/* FAQ */}
           <a

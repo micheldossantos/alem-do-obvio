@@ -1,10 +1,12 @@
+import heroImage from "../assets/hero.png"
+
 function Hero() {
   return (
     <section
       id="inicio"
       className="overflow-hidden bg-slate-50"
     >
-      <div className="mx-auto grid min-h-[calc(100vh-81px)] max-w-7xl items-center gap-16 px-6 py-16 md:grid-cols-2 md:py-24">
+      <div className="mx-auto grid min-h-[calc(100vh-81px)] max-w-7xl items-center gap-8 px-6 py-16 md:grid-cols-2 md:py-24">
 
         {/* Conteúdo */}
         <div className="max-w-2xl">
@@ -47,26 +49,18 @@ function Hero() {
         </div>
 
         {/* Área da ilustração */}
-        <div className="relative flex min-h-[420px] items-center justify-center">
+        <div className="relative flex min-h-[420px] items-center justify-center md:-ml-6">
 
+          {/* Elemento visual de fundo */}
           <div className="absolute h-72 w-72 rounded-full bg-blue-100 blur-3xl" />
 
-          <div className="relative flexh-[360px]  w-full max-w-[460px] items-center justify-center rounded-[2rem] border border-blue-100 bg-white/80 shadow-xl shadow-blue-950/5 backdrop-blur-sm">
-
-            <div className="text-center">
-              <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-100 text-2xl">
-                🧩
-              </div>
-
-              <p className="font-semibold text-blue-950">
-                Ilustração principal
-              </p>
-
-              <p className="mt-2 text-sm text-slate-400">
-                Em breve
-              </p>
-            </div>
-
+          {/* Ilustração principal */}
+          <div className="relative flex h-[400px] w-full max-w-[520px] items-center justify-center">
+            <img
+              src={heroImage}
+              alt="Ilustração representando diferentes formas de perceber e compreender o mundo"
+              className="h-full w-full object-contain"
+            />
           </div>
 
         </div>

@@ -1,3 +1,5 @@
+import tagHeroIllustration from '../../assets/tag-hero-illustration.svg'
+
 function AnxietyHero() {
   return (
     <section
@@ -63,22 +65,11 @@ function AnxietyHero() {
 
             <div className="flex h-full w-full items-center justify-center rounded-[2rem] border border-blue-100 bg-white/70 shadow-xl shadow-blue-950/5 backdrop-blur-sm">
 
-              <div className="max-w-xs px-8 text-center">
-
-                <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-2xl bg-blue-100 text-2xl">
-                  🧠
-                </div>
-
-                <p className="mt-5 font-semibold text-blue-950">
-                  Um pensamento de cada vez.
-                </p>
-
-                <p className="mt-2 text-sm leading-6 text-slate-400">
-                  Em breve, uma ilustração para representar visualmente
-                  a experiência da ansiedade.
-                </p>
-
-              </div>
+              <img
+                src={tagHeroIllustration}
+                alt="Ilustração de uma pessoa em pose calma, com pensamentos ao redor da cabeça se acalmando em um único pensamento central"
+                className="h-full w-full max-w-sm object-contain p-6"
+              />
 
             </div>
 
